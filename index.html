@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VORTEX LAB | Quantum Reality Engine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="text-white font-sans">
+
+    <div id="canvas-container"></div>
+
+    <!-- Navigation -->
+    <nav class="flex justify-between items-center p-6 lg:px-12 fixed w-full z-50 glass border-b border-white/5">
+        <div class="text-2xl font-bold tracking-tighter gradient-text">VORTEX<span class="text-sky-400">.LAB</span></div>
+        <div class="space-x-8 hidden md:flex text-xs uppercase tracking-widest text-slate-300 font-medium">
+            <a href="#hero" class="hover:text-sky-400 transition duration-300">Quantum</a>
+            <a href="#features" class="hover:text-sky-400 transition duration-300">Systems</a>
+            <a href="#showcase" class="hover:text-sky-400 transition duration-300">Research</a>
+            <a href="#contact" class="hover:text-sky-400 transition duration-300">Portal</a>
+        </div>
+        <button
+            class="px-6 py-2 neon-button rounded-full text-xs uppercase font-bold text-white tracking-wider">
+            Initialize
+        </button>
+    </nav>
+
+    <main class="relative">
+
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-screen flex items-center px-6 lg:px-12 max-w-7xl mx-auto pt-20">
+            <div class="grid lg:grid-cols-2 gap-12 items-center w-full">
+                <div class="z-10 fade-in">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="relative w-3 h-3">
+                            <div class="absolute w-3 h-3 bg-sky-500 rounded-full"></div>
+                            <div class="absolute w-3 h-3 bg-sky-400 rounded-full pulse-ring"></div>
+                        </div>
+                        <span class="text-sky-400 text-xs uppercase tracking-[0.3em] font-bold">
+                            Reality Engine v7.3 Online
+                        </span>
+                    </div>
+                    
+                    <h1 class="text-6xl lg:text-8xl font-black mb-6 leading-none tracking-tight">
+                        QUANTUM<br>
+                        <span class="gradient-text text-glow">SYNTHESIS</span>
+                    </h1>
+                    
+                    <p class="text-slate-300 max-w-lg text-lg mb-8 leading-relaxed font-light">
+                        Manipulating probability matrices through advanced neural architectures. 
+                        Experience reality at <span class="text-white font-semibold">1.21 petahertz</span>.
+                    </p>
+                    
+                    <div class="flex gap-4 flex-wrap">
+                        <button
+                            class="neon-button text-white font-bold py-4 px-10 rounded-xl shadow-lg shadow-sky-500/20">
+                            Enter Simulation
+                        </button>
+                        <button class="glass py-4 px-10 rounded-xl hover:bg-white/5 transition border border-white/10 text-white font-medium">
+                            Read Manifesto
+                        </button>
+                    </div>
+
+                    <div class="mt-12 flex gap-8 text-xs border-t border-white/5 pt-6">
+                        <div>
+                            <div class="text-slate-500 uppercase mb-1 tracking-wider">Active Nodes</div>
+                            <div class="text-2xl font-mono text-sky-400">847,392</div>
+                        </div>
+                        <div>
+                            <div class="text-slate-500 uppercase mb-1 tracking-wider">Quantum States</div>
+                            <div class="text-2xl font-mono text-fuchsia-400">∞</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:flex justify-end hidden fade-in">
+                    <div class="glass glow-box p-8 rounded-3xl w-80 space-y-6 border border-white/10">
+                        <div class="text-xs text-slate-400 uppercase border-b border-white/10 pb-3 tracking-widest">System Metrics</div>
+                        
+                        <div>
+                            <div class="flex justify-between text-xs mb-2">
+                                <span class="text-slate-300">Neural Load</span>
+                                <span class="text-sky-400 font-mono">87.3%</span>
+                            </div>
+                            <div class="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-sky-500 to-blue-600 w-[87%] shadow-[0_0_10px_rgba(14,165,233,0.5)]"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs mb-2">
+                                <span class="text-slate-300">Probability Flux</span>
+                                <span class="text-fuchsia-400 font-mono">94.1%</span>
+                            </div>
+                            <div class="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-fuchsia-500 to-pink-600 w-[94%] shadow-[0_0_10px_rgba(217,70,239,0.5)]"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs mb-2">
+                                <span class="text-slate-300">Entanglement</span>
+                                <span class="text-emerald-400 font-mono">99.9%</span>
+                            </div>
+                            <div class="h-1.5 w-full bg-slate-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-emerald-400 to-teal-500 w-[99%] shadow-[0_0_10px_rgba(52,211,153,0.5)]"></div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-white/10">
+                            <div class="flex items-center gap-2 text-xs text-emerald-400 font-mono mb-1">
+                                <span class="relative flex h-2 w-2">
+                                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                  <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                                </span>
+                                SYSTEMS NOMINAL
+                            </div>
+                            <div class="text-[10px] text-slate-500">Last sync: 0.003ms ago</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-32 px-6 lg:px-12 max-w-7xl mx-auto">
+            <div class="text-center mb-20 fade-in">
+                <span class="text-purple-400 text-xs uppercase tracking-[0.3em] font-bold">Core Technologies</span>
+                <h2 class="text-5xl lg:text-6xl font-black mt-4 gradient-text">Breakthrough Systems</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass glow-box p-8 rounded-2xl hover-scale fade-in">
+                    <div class="text-4xl mb-4">🌀</div>
+                    <h3 class="text-2xl font-bold mb-3 text-purple-300">Vortex Engine</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Harness dimensional rifts for unprecedented computational throughput. Process parallel realities simultaneously.
+                    </p>
+                    <div class="mt-6 text-xs text-purple-400 font-mono">→ LEARN MORE</div>
+                </div>
+
+                <div class="glass glow-box p-8 rounded-2xl hover-scale fade-in">
+                    <div class="text-4xl mb-4">⚡</div>
+                    <h3 class="text-2xl font-bold mb-3 text-pink-300">Plasma Neural Net</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Bio-synthetic consciousness matrices that learn from quantum fluctuations in real-time.
+                    </p>
+                    <div class="mt-6 text-xs text-pink-400 font-mono">→ LEARN MORE</div>
+                </div>
+
+                <div class="glass glow-box p-8 rounded-2xl hover-scale fade-in">
+                    <div class="text-4xl mb-4">🔮</div>
+                    <h3 class="text-2xl font-bold mb-3 text-cyan-300">Reality Forge</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Construct and deconstruct matter at the atomic level. Materialize digital concepts into physical form.
+                    </p>
+                    <div class="mt-6 text-xs text-cyan-400 font-mono">→ LEARN MORE</div>
+                </div>
+
+                <div class="glass glow-box p-8 rounded-2xl hover-scale fade-in">
+                    <div class="text-4xl mb-4">🧬</div>
+                    <h3 class="text-2xl font-bold mb-3 text-green-300">DNA Compiler</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Translate genetic code into executable programs. Biology meets silicon at the molecular junction.
+                    </p>
+                    <div class="mt-6 text-xs text-green-400 font-mono">→ LEARN MORE</div>
+                </div>
+
+                <div class="glass glow-box p-8 rounded-2xl hover-scale fade-in">
+                    <div class="text-4xl mb-4">🌌</div>
+                    <h3 class="text-2xl font-bold mb-3 text-indigo-300">Cosmic Bridge</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Establish instantaneous communication across galactic distances using entangled particle pairs.
+                    </p>
+                    <div class="mt-6 text-xs text-indigo-400 font-mono">→ LEARN MORE</div>
+                </div>
+
+                <div class="glass glow-box p-8 rounded-2xl hover-scale fade-in">
+                    <div class="text-4xl mb-4">🎭</div>
+                    <h3 class="text-2xl font-bold mb-3 text-orange-300">Hologram Weaver</h3>
+                    <p class="text-gray-400 leading-relaxed">
+                        Generate photo-realistic holographic projections indistinguishable from physical objects.
+                    </p>
+                    <div class="mt-6 text-xs text-orange-400 font-mono">→ LEARN MORE</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Showcase Section -->
+        <section id="showcase" class="py-32 px-6 lg:px-12 max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="fade-in">
+                    <span class="text-purple-400 text-xs uppercase tracking-[0.3em] font-bold">Case Study 2026</span>
+                    <h2 class="text-4xl lg:text-5xl font-black mt-4 mb-6 leading-tight">
+                        The <span class="gradient-text">Prometheus</span> Initiative
+                    </h2>
+                    <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                        In collaboration with CERN and NASA, we successfully created the first stable artificial wormhole, 
+                        maintaining quantum coherence for 47.3 milliseconds.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <div class="w-2 h-2 bg-purple-500 rounded-full mt-2"></div>
+                            <div>
+                                <div class="font-bold text-purple-300">Quantum Entanglement Stability</div>
+                                <div class="text-gray-400 text-sm">99.97% coherence maintained across 4D spacetime</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-2 h-2 bg-pink-500 rounded-full mt-2"></div>
+                            <div>
+                                <div class="font-bold text-pink-300">Energy Efficiency</div>
+                                <div class="text-gray-400 text-sm">Reduced power consumption by 847% vs theoretical models</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-2 h-2 bg-cyan-500 rounded-full mt-2"></div>
+                            <div>
+                                <div class="font-bold text-cyan-300">Practical Applications</div>
+                                <div class="text-gray-400 text-sm">Instant data transfer, time-dilated computing, reality anchoring</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass glow-box p-8 rounded-3xl fade-in">
+                    <img src="https://picsum.photos/seed/quantum/600/400" alt="Quantum Lab" class="rounded-xl mb-6 w-full">
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div>
+                            <div class="text-3xl font-black text-purple-400">847</div>
+                            <div class="text-xs text-gray-500 uppercase">Experiments</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-black text-pink-400">23</div>
+                            <div class="text-xs text-gray-500 uppercase">Discoveries</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-black text-cyan-400">∞</div>
+                            <div class="text-xs text-gray-500 uppercase">Possibilities</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="py-20 px-6 lg:px-12 max-w-7xl mx-auto">
+            <div class="glass glow-box rounded-3xl p-12">
+                <div class="grid md:grid-cols-4 gap-8 text-center">
+                    <div class="fade-in">
+                        <div class="text-5xl font-black gradient-text mb-2">1.21</div>
+                        <div class="text-sm text-gray-400 uppercase tracking-wider">Petahertz Processing</div>
+                    </div>
+                    <div class="fade-in">
+                        <div class="text-5xl font-black gradient-text mb-2">99.9%</div>
+                        <div class="text-sm text-gray-400 uppercase tracking-wider">Quantum Accuracy</div>
+                    </div>
+                    <div class="fade-in">
+                        <div class="text-5xl font-black gradient-text mb-2">0.001</div>
+                        <div class="text-sm text-gray-400 uppercase tracking-wider">Millisecond Latency</div>
+                    </div>
+                    <div class="fade-in">
+                        <div class="text-5xl font-black gradient-text mb-2">847K</div>
+                        <div class="text-sm text-gray-400 uppercase tracking-wider">Active Nodes</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-32 px-6 lg:px-12 max-w-4xl mx-auto text-center">
+            <div class="fade-in">
+                <span class="text-purple-400 text-xs uppercase tracking-[0.3em] font-bold">Join The Revolution</span>
+                <h2 class="text-5xl lg:text-6xl font-black mt-4 mb-6 gradient-text">
+                    Ready to Transcend?
+                </h2>
+                <p class="text-gray-300 text-lg mb-12 max-w-2xl mx-auto">
+                    Connect with our research team and explore how quantum synthesis can elevate your reality.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+                    <input 
+                        type="email" 
+                        placeholder="your.email@domain.com" 
+                        class="glass px-6 py-4 rounded-xl text-white placeholder-gray-500 outline-none focus:ring-2 focus:ring-purple-500 transition w-full sm:w-80"
+                    >
+                    <button class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white font-bold py-4 px-10 rounded-xl transition transform hover:scale-105">
+                        Request Access
+                    </button>
+                </div>
+
+                <div class="flex justify-center gap-8 text-sm text-gray-400">
+                    <a href="#" class="hover:text-purple-400 transition">Documentation</a>
+                    <a href="#" class="hover:text-purple-400 transition">Research Papers</a>
+                    <a href="#" class="hover:text-purple-400 transition">GitHub</a>
+                    <a href="#" class="hover:text-purple-400 transition">Discord</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-12 border-t border-white/10 px-6 lg:px-12">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6 text-xs text-gray-500 tracking-wider uppercase">
+                    <div>&copy; 2026 Vortex Laboratory International</div>
+                    <div class="flex gap-8">
+                        <span>Privacy Shield</span>
+                        <span>Quantum Terms</span>
+                        <span>Coordinates: 37.7749° N, 122.4194° W</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
